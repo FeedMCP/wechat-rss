@@ -2,6 +2,8 @@
 
 **彻底告别微信读书扫码登录、Cookie 掉线、WeWe-RSS 封号风险！一行命令把任意微信公众号转为标准 RSS 2.0 XML 与 OPML 订阅表，支持 Follow / Reeder / NetNewsWire / FreshRSS / Miniflux，支持全文 `<content:encoded>`、本地缓存防重复扣费，以及 GitHub Pages 免费定时托管。**
 
+> **🌐 只想单篇导出或查数据？免费免登录网页工具：[公众号文章导出 Markdown & 阅读数](https://feedmcp.com/zh/tools/wechat-article-export/?utm_source=github-wechat-rss)** · **[微信指数在线查询](https://feedmcp.com/zh/tools/wechat-index/?utm_source=github-wechat-rss)**
+
 > 底层接入 [FeedMCP](https://feedmcp.com/zh/?utm_source=github-wechat-rss) 公开数据 API · [获取 API Key（邮箱注册即送 $0.10 试用额度，无需绑卡）](https://feedmcp.com/zh/console/keys/?utm_source=github-wechat-rss) · [微信公众号接口文档](https://feedmcp.com/zh/apis/wechat_mp/?utm_source=github-wechat-rss)
 
 ---
